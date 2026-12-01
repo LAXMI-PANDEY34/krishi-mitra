@@ -1,16 +1,83 @@
-# React + Vite
+# 🌱 Krishi Mitra – Smart Farming Assistant
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Krishi Mitra** is a farmer-friendly web application designed to help farmers access useful agricultural information through a simple and easy-to-use platform.
 
-Currently, two official plugins are available:
+## 🌾 About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Krishi Mitra aims to make farming information more accessible to farmers. It provides a simple interface with Hindi and English language support, making the application easier to use.
 
-## React Compiler
+## ✨ Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- 🔐 **User Authentication:** Sign up and log in securely.
+- 🔑 **Forgot Password:** Reset your password when needed.
+- 🌐 **Bilingual Support:** Switch between Hindi and English.
+- 📊 **Dashboard:** Access the application's main dashboard after login.
+- 🚪 **Secure Logout:** Log out of your account.
+- 📱 **User-Friendly Interface:** Simple and clean design.
 
-## Expanding the Oxlint configuration
+## 🛠️ Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- React 19
+- Vite
+- Tailwind CSS
+- Supabase Authentication
+- Lucide React
+
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Open the Project
+
+```bash
+cd krishi-mitra
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Configure Environment Variables
+
+Create a `.env.local` file in the project root directory and add:
+
+```env
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_PUBLISHABLE_KEY=your_supabase_publishable_key
+```
+
+Replace the values with your own Supabase project credentials.
+
+### 5. Start the Development Server
+
+```bash
+npm run dev
+```
+
+Open the local URL shown in your terminal.
+
+## 🔒 Security
+
+- Never upload `.env.local` to GitHub.
+- Never expose Supabase secret or service role keys.
+- Keep your project credentials secure.
+
+## 🎯 Project Goal
+
+The goal of Krishi Mitra is to build a simple digital platform that can make agricultural services and information easier to access for farmers.
+
+## 👩‍💻 Developer
+
+**Laxmi Pandey**
+
+Created with ❤️ using React, Vite and Supabase.
+
+---
+
+**Krishi Mitra – Your Smart Farming Companion 🌱**
